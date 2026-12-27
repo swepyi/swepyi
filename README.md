@@ -15,7 +15,7 @@ A modern, modular **PC Performance & Optimization Suite** built with safety firs
 
 ### 🌐 Community & Status
 - **ASCEND** is currently in pre-release development (public repository & downloadable builds coming soon).
-- Follow progress, share feedback, and join **swepyi's Lab** on Discord: `[MEGHIVO_LINKED]`
+- Follow progress, share feedback, and join **swepyi's Lab** on Discord: https://discord.gg/G8uwj98qGp
 
 ### 🛠️ Tech Stack & Tools
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
