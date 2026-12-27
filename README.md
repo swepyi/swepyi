@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.png" alt="swepyi banner" width="100%" />
+  <img src="./banner.jpeg" alt="swepyi banner" width="100%" />
 </div>
 
 ### 👨‍💻 Rólam
@@ -23,6 +23,5 @@ Egy modern, moduláris **PC Performance & Optimization Suite**, amelyben a bizto
 
 ### 📊 GitHub Statisztikák
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swepyi&show_icons=true&theme=tokyonight&hide_border=true" alt="swepyi statisztikái" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=swepyi&theme=tokyonight&hide_border=true" alt="swepyi streak" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=swepyi&show_icons=true&theme=tokyonight&hide_border=true" alt="swepyi statisztikái" height="150" />
 </div>
