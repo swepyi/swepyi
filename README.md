@@ -20,8 +20,3 @@ Egy modern, moduláris **PC Performance & Optimization Suite**, amelyben a bizto
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-### 📊 GitHub Statisztikák
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=swepyi&show_icons=true&theme=tokyonight&hide_border=true" alt="swepyi statisztikái" height="150" />
-</div>
